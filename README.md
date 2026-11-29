@@ -12,6 +12,13 @@
 ![ОС](https://img.shields.io/badge/ОС-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
 
 </div>
+
+## How to install
+
+1.Open the latest [release](https://github.com/smadexk/new-clicker./releases/latest).
+2. Download the new clicker.exe file.
+3. Windows may show a SmartScreen warning. Click "More info", then "Run anyway".
+
 ## Features
 
 * **Mouse actions**: left, right or middle button, repeated at a set interval or held down.
