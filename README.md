@@ -6,8 +6,8 @@
 
 ### new clicker.
 
-![Версия](https://img.shields.io/github/v/release/smadexk/new-obhod-releases)
-![Скачиваний](https://img.shields.io/github/downloads/smadexk/new-obhod-releases/total)
+![Версия](https://img.shields.io/github/v/release/smadexk/new-clicker.)
+![Скачиваний](https://img.shields.io/github/downloads/smadexk/new-clicker./total)
 ![Языки](https://img.shields.io/badge/языки-RU%20%7C%20EN-2ea44f)
 ![ОС](https://img.shields.io/badge/ОС-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
 
