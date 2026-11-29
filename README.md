@@ -15,7 +15,7 @@
 
 ## How to install
 
-1.Open the latest [release](https://github.com/smadexk/new-clicker./releases/latest).
+1. Open the latest [release](https://github.com/smadexk/new-clicker./releases/latest).
 2. Download the new clicker.exe file.
 3. Windows may show a SmartScreen warning. Click "More info", then "Run anyway".
 
