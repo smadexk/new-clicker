@@ -1,11 +1,17 @@
-# new clicker.
+<div align="center">
+ <img width="1254" height="1254" alt="Глитч-граффити «new» с курсором" src="https://github.com/user-attachments/assets/98254e8f-54a8-4995-af76-b320c85a3b24" />
+</div>
 
-A small Windows auto-clicker with a clean dark/light UI.
-Add as many mouse and keyboard actions as you need, each one either clicks/presses
-repeatedly at its own interval or is held down until you stop it.
+<div align="center">
 
-!\[logo](logo.png)
+### new clicker.
 
+![Версия](https://img.shields.io/github/v/release/smadexk/new-obhod-releases)
+![Скачиваний](https://img.shields.io/github/downloads/smadexk/new-obhod-releases/total)
+![Языки](https://img.shields.io/badge/языки-RU%20%7C%20EN-2ea44f)
+![ОС](https://img.shields.io/badge/ОС-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
+
+</div>
 ## Features
 
 * **Mouse actions**: left, right or middle button, repeated at a set interval or held down.
