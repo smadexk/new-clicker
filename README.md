@@ -1,5 +1,5 @@
 <div align="center">
- <img width="1254" height="1254" alt="Глитч-граффити «new» с курсором" src="https://github.com/user-attachments/assets/98254e8f-54a8-4995-af76-b320c85a3b24" />
+ <img width="128" height="128" alt="Глитч-граффити «new» с курсором" src="https://github.com/user-attachments/assets/98254e8f-54a8-4995-af76-b320c85a3b24" />
 </div>
 
 <div align="center">
