@@ -22,7 +22,7 @@ import time
 from pathlib import Path
 
 from PySide6.QtCore import Qt, QObject, QPoint, QPointF, QRectF, QRegularExpression, Signal, QTimer
-from PySide6.QtGui import (QAction, QBrush, QColor, QPainter, QPainterPath, QPen,
+from PySide6.QtGui import (QAction, QBrush, QColor, QIcon, QPainter, QPainterPath, QPen,
                            QPixmap, QRegularExpressionValidator)
 from PySide6.QtWidgets import (
     QApplication, QComboBox, QFrame, QHBoxLayout, QLabel, QLineEdit, QMenu,
@@ -30,9 +30,14 @@ from PySide6.QtWidgets import (
 )
 from pynput import keyboard, mouse
 
-BASE = Path(__file__).resolve().parent
-LOGO_PATH = BASE / "logo.png"
-SETTINGS_PATH = BASE / "settings.json"
+if getattr(sys, "frozen", False):
+    # собранный exe: логотип внутри, настройки сохраняем рядом с exe
+    RES_DIR = Path(getattr(sys, "_MEIPASS", Path(sys.executable).parent))
+    DATA_DIR = Path(sys.executable).resolve().parent
+else:
+    RES_DIR = DATA_DIR = Path(__file__).resolve().parent
+LOGO_PATH = RES_DIR / "logo.png"
+SETTINGS_PATH = DATA_DIR / "settings.json"
 
 MARGIN = 18
 WIN_W = 430 + 2 * MARGIN
@@ -971,8 +976,12 @@ class Window(QWidget):
 
 
 def main():
+    if sys.platform == "win32":
+        # Отдельный идентификатор приложения: панель задач показывает наш логотип, а не значок Python
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("aporiaxk.newclicker")
     app = QApplication(sys.argv)
     app.setQuitOnLastWindowClosed(False)
+    app.setWindowIcon(QIcon(load_logo(256)))
     win = Window()
     win.show()
     sys.exit(app.exec())
